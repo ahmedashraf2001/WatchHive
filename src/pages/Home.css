@@ -1,0 +1,239 @@
+  .movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .movie-card {
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .movie-card:hover {
+    transform: scale(1.05);
+  }
+
+  .movie-card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .movie-card h4,
+  .movie-card p {
+    margin: 10px 0 0;
+    color: white;
+  }
+  .container {
+  padding: 100px 20px 20px; /* ⬅️ push content down */
+  text-align: center;
+}
+
+  form {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+form input {
+  padding: 10px 15px;
+  width: 400px;         /* wider */
+  max-width: 90%;       /* responsive */
+  border: 1px solid #444;
+  border-radius: 25px;  /* rounded pill shape */
+  background-color: #111;
+  color: white;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* focus effect */
+form input:focus {
+  border-color: white;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+form button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 25px;
+  background-color: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+}
+
+ .navbar {
+  background-color: #000;
+  padding: 8px 0;   /* smaller height */
+  border-bottom: 1px solid #333;
+  top: 0;
+  position: fixed;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  align-items: center; /* 👈 vertically center */
+  position: relative; /*for button underline*/
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+  position: relative;
+}
+
+
+/* Hover effect without underline */
+.nav-links a:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+  button {
+    padding: 8px 16px;
+    background-color:white;
+    color: black;
+    border: 1px solid white;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+  }
+
+  button:hover {
+    background-color: black;
+    color: white;
+  }
+  .pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid white;
+  background: black;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pagination button:hover {
+  background: white;
+  color: black;
+}
+
+.pagination .active-page {
+  background: white;
+  color: black;
+  font-weight: bold;
+}
+.movie-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.movie-modal-content {
+  background-color: #1f1f1f;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  color: white;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  text-align: center;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.movie-modal-content img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.movie-modal-content button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.movie-modal-content button:hover {
+  background: #eee;
+}
+.movie-modal-content p {
+  color: #ccc;
+  margin: 10px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.movie-modal-content h2 {
+  margin-bottom: 10px;
+}
+
